@@ -1,0 +1,16 @@
+<div class="form-group mb-3">
+    <label for="nom">Nom:</label>
+    <input
+        type="text"
+        name="nom"
+        id="nom"
+        placeholder="Nom et Prenom"
+        class="form-control rounded-pill"
+    />
+</div>
+
+
+let nom = document.getElementById("nom").value;
+console.log(nom);
+let nameAndResult = `${nom} ${result}`;
+resultElement.innerText = nameAndResult;

@@ -16,6 +16,15 @@
       <h1>Les Operations</h1>
       <form onsubmit="calcul(event)">
         <div class="form-group mb-3">
+          <label for="nom">Nom:</label>
+          <input
+            type="text"
+            name="nom"
+            id="nom"
+            placeholder="Nom et Prenom"
+            class="form-control rounded-pill"
+          />
+        <div class="form-group mb-3">
           <label for="premierNombre">Premier Nombre:</label>
           <input
             type="number"
@@ -57,7 +66,11 @@
           Calculer
         </button>
       </form>
-      <p id="result"></p>
+      <div>
+        <span id="initiales" class="bg-secondary rounded-pill"></span>
+        <span id="result"></span>
+      </div>
+      
     </div>
 
     <script src="scripts/tp.js"></script>

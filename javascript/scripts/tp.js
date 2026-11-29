@@ -1,26 +1,47 @@
 const calcul = (event) => {
   event.preventDefault();
+  let nom = document.getElementById("nom").value;
+  console.log(nom);
+
   let premierNombre = Number(document.getElementById("premierNombre").value);
   let secondNombre = Number(document.getElementById("secondNombre").value);
   let operation = document.getElementById("operation").value;
+  let initiales = document.getElementById("initiales");
   let resultElement = document.getElementById("result");
   let result;
-
-  console.log(premierNombre, operation, secondNombre);
+  let resultSentence;
 
   if (operation === "add") {
     result = add(premierNombre, secondNombre);
+    resultSentence = `${nom}, la somme de ${premierNombre} et de ${secondNombre} est ${result}.`;
   } else if (operation == "sub") {
     result = sub(premierNombre, secondNombre);
+    resultSentence = `${nom}, la substraction de ${premierNombre} par ${secondNombre} est ${result}.`;
   } else if (operation == "divide") {
     result = div(premierNombre, secondNombre);
+    resultSentence = `${nom}, la division de ${premierNombre} par ${secondNombre} est ${result}.`;
   } else if (operation == "multiply") {
     result = multiply(premierNombre, secondNombre);
+    resultSentence = `${nom}, la multiplication de ${premierNombre} et de ${secondNombre} est ${result}.`;
   } else {
     result = modulo(premierNombre, secondNombre);
+    resultSentence = `${nom}, la modulo de ${premierNombre} par ${secondNombre} est ${result}.`;
   }
+  let nameAndResult = `${nom} ${result}`;
 
-  resultElement.innerText = result;
+  //   longueur d'une length
+  console.log(nameAndResult.length);
+
+  //Initiale
+  let firstnameAndLastName = nom.split(" ");
+  console.log(firstnameAndLastName);
+  let prenomInit = firstnameAndLastName[0][0];
+  let nomInit = firstnameAndLastName[1][0];
+  let init = `${prenomInit}${nomInit}`;
+
+  nameAndResult = `${init} ${result}`;
+  initiales.innerText = init;
+  resultElement.innerText = resultSentence;
 };
 
 const add = (num1, num2) => {
