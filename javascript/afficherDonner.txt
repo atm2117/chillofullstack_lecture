@@ -1,0 +1,31 @@
+Afficher des donnees:
+
+Notre requete renvoie un tableau composE d'objet.
+Ajouter le lien bootstrap a notre css.
+Chercher le 'table' sur bootstrap.
+Les titres de colonne seront dans le <thead> accompagnE des <th>.
+Les valeurs des valeurs des colonne seront dans le <tbody> aves des <tr> et <td>.
+Utiliser une boucle pour recuperer les donnEes. handleData()
+JSON objet: Un couple de key-value pair.
+
+On aura un tableLines="" qui sera placer juste avant notre boucle.
+Lors de chaque boucle, on va:
+    recuperer les donnEes de l'utilisateurs a la position donnEe
+    stocket les informations sous forme d'une ligne du tableau dans une variable tableLine
+    tableLine= `
+        <tr>
+            <td>${user.name}</td>
+            <td>${user.phone}</td>
+            <td>${user.email}</td>
+        </tr> `;
+    puis on va concatener tableLine avec l'ancienne valeurs de tableLines
+    tableLines = tableLines + tableLine;
+
+A la fin de la boucle, on pourra peupler le tableau grace a:
+    On va donner un id a notre tbody. <tbody id="user-id">
+    Grace au document.getElementById().innerhtml, on pourra peupler le tableau.
+
+
+TP:
+    Utiliser bootstrap pour ajouter un titre et 2 bouttons permettant de switch entre un tableau et une grille.
+    Utiliser 2 fonctions differentes pour changer l'affichage.

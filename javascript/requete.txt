@@ -1,0 +1,29 @@
+Requetes:
+
+https://jsonplaceholder.typicode.com/
+    Free API.
+
+Fichier: users.html, users.js
+
+La requete du client via le navigateur a un serveur.
+Faire une requete en utilisant un url.
+fetch() est la methode utiliser dans notre javascript pour faire une requete.
+
+Le serveur process la requete et renvoi une reponse.
+
+Recuperer les information du jsonplaceholder api et les afficher sur notre page en forme de tableau.
+
+<body onload="fetchUser()">
+
+const result = fetch('https://jsonplaceholder.typicode.com/users');
+console.log(result);
+
+Une promise.
+une requete asynchronous: Quand on fait une requete, le navigateur pourra effectuer d'autre reponse au meme moment.
+
+.then() pour attendre la reponse.
+.then((response) => {}), une fois la reponse recu, on peut effectuer des operations dessus.
+
+JSON: Javascript Object Notation.
+Convertir notre reponse en format json, response.json();
+Extraire la reponse sous format json.
