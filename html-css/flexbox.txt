@@ -1,3 +1,6 @@
+Le flex est utiliser pour aligner les elements sur un seul axe.
+Soit l'axe des X ou l'axe des Y.
+
 Steps:
     Annoter le parent avec "display: flex".
     Annoter le parent avec "justify-content: space-between" pour occuper les extremitEs.

@@ -6,17 +6,22 @@ Ils fonctionnent de la meme maniere qu'une boucle.
 const usersAsTable = users.map(
   (user) =>
     `<tr>
-    <td>${user.name}</td>
-    <td>${user.phone}</td>
-    <td>${user.email}</td>
-  </tr>`,
+      <td>${user.name}</td>
+      <td>${user.phone}</td>
+      <td>${user.email}</td>
+    </tr>`,
 );
 
-usersAsTable.join();
-join(): joins les elements d'une liste sans separateur.
+usersAsTable.join("");
+join(""): joins les elements d'une liste sans separateur.
 join("-"): joins les elements d'une liste avec "-" comme separateur.
 
 Filter:
   Ajouter une input pour faire une recherche sur l'ecran.
   Une fois qu'un element est saisi dans la zone de recherche, le tableau/grille diminue.
   keypress et onkeyup pour faire notre recherche.
+  result of filter > -1, it exist.
+
+
+Callback:
+  Une methode executer a l'interieur d'une autre methode.
