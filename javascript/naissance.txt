@@ -1,0 +1,30 @@
+Object:
+    id
+    date
+    enfant
+        nom
+        prenom
+        date de naissance
+        sexe
+    firstParent
+        nom
+        prenom
+        phone
+    secondParent
+        nom
+        prenom
+        phone
+    etablissement
+        nom
+        address: 'ville, pays, rue'
+
+Array[]
+    Object {}
+        Properties(key-value) "nom": Fred
+
+Au chargement de la page (onload()):
+    recuperer les arrays de json
+    transformer en html (.map())
+    afficher
+
+https://json-generator.com/

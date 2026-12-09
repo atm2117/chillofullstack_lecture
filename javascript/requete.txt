@@ -27,3 +27,8 @@ une requete asynchronous: Quand on fait une requete, le navigateur pourra effect
 JSON: Javascript Object Notation.
 Convertir notre reponse en format json, response.json();
 Extraire la reponse sous format json.
+
+JS:
+    Traitement des donnEes pour l'affichage css.
+    Requete pour chercher les donnEes sur le site web.
+    Mimic the backend using jsonplaceholder.

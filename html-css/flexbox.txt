@@ -1,6 +1,12 @@
 Le flex est utiliser pour aligner les elements sur un seul axe.
 Soit l'axe des X ou l'axe des Y.
 
+100vh: 100% de la vue horizol.
+.container {
+    height: 100vh;
+}
+naissance.html et naissance.css
+
 Steps:
     Annoter le parent avec "display: flex".
     Annoter le parent avec "justify-content: space-between" pour occuper les extremitEs.
@@ -45,3 +51,7 @@ stretch across the row the way block elements do.
     To take the remainder of the screen, use flex: 1;
 
     Add "overflow: hidden" so the children are clipped to the rounded shape
+
+
+    text-align et align-items sont presque similaire. Mais text-align est recommender.
+    text-align prend une plus grand largeur et centre tout les elements.
