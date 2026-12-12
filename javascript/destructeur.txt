@@ -1,0 +1,8 @@
+Destructeur:
+    extraire les elements d'un objet.
+    Au lieu de traiter toute les informations, on va traiter les informations qui nous interesse.
+
+
+const display = ({id, name, email, phone}) => {
+
+}
