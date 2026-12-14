@@ -1,0 +1,8 @@
+onclick()
+onload()
+onchange()
+onkeyup()
+
+document.addEventListener()
+document.getElementById()
+document.getElementsByClassName()

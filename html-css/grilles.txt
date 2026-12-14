@@ -1,1 +1,33 @@
 Grilles:
+    Des cellules sur excels ou des petits carrEes.
+
+    Grilles avec 2 colonnes et 2 rows.
+
+.grid {
+    display: grid;
+    grid-template-columns: 100px 100px;
+    grid-template-rows: 100px 100px;
+    /* row-gap: 10px;
+    column-gap: 10px; */
+}
+
+.grid .item {
+    border: 1px solid #670707;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+Utiliser une fraction de l'espace:
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 100px 100px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 100px 100px;
+}

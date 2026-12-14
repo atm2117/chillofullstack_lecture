@@ -1,0 +1,3 @@
+Generer un json: https://json-generator.com/
+Recuperer du json en ligne: https://jsonplaceholder.typicode.com/users
+Recuperer des photos d'utilisateur: https://jsonplaceholder.typicode.com/users
