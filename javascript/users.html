@@ -36,15 +36,29 @@
     </header>
 
     <div class="container">
-      <input
-        type="text"
-        class="form-control mb-3"
-        id="recherche"
-        placeholder="Rechercher un utilisateur"
-        onkeyup="filter()"
-      />
+      <div class="d-flex gap-2">
+        <input
+          type="text"
+          class="form-control mb-3"
+          style="flex: 3"
+          id="recherche"
+          placeholder="Rechercher un utilisateur"
+          onkeyup="render()"
+        />
+        <select
+          class="form-control mb-3"
+          style="flex: 1"
+          id="sortFilter"
+          onchange="render()"
+        >
+          <option value="Nom">Nom</option>
+          <option value="Phone">Phone</option>
+          <option value="Email">Email</option>
+        </select>
+      </div>
+
       <div id="containerId"></div>
-      <script src="scripts/users.js"></script>
     </div>
+    <script src="scripts/users.js"></script>
   </body>
 </html>

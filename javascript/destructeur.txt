@@ -1,8 +1,19 @@
 Destructeur:
-    extraire les elements d'un objet.
+    Extraire les elements d'un objet dont on a besoin.
     Au lieu de traiter toute les informations, on va traiter les informations qui nous interesse.
 
 
 const display = ({id, name, email, phone}) => {
 
 }
+
+
+Detruit les elements de l'array un a un avant de les stockers dans un autres array.
+
+let eleves= ["Chris", "Fred", "John"];
+let enfants= ["Nathan",...eleves];
+console.log(enfants);
+
+let numbers= Array.from(Array(10).keys());
+let doubles= numbers.map(number => number*2);
+console.log(numbers, doubles);

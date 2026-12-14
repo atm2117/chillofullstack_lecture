@@ -170,17 +170,37 @@ const declarations = [
   },
 ];
 
+const showDetails = (id) => {
+  const filteredDeclaration = declarations.filter(
+    (declaration) => declaration.id === id,
+  );
+  if (filteredDeclaration.length > 0) {
+    console.log(" ======================== ");
+    console.log(filteredDeclaration[0]);
+    console.log(" ======================== ");
+  }
+};
 const display = () => {
   console.log(declarations);
 
   const declarationtBody = declarations.map((declaration) => {
+    const {
+      id,
+      date,
+      child: { firstName, lastName },
+      firstParent: { firstName: fpFirstName, lastName: fpLastName },
+      secondParent: { firstName: spFirstName, lastName: spLastName },
+    } = declaration;
     const line = `
         <tr>
-            <td>${declaration.date}</td>
-            <td >${declaration.child.lastName}</td>
-            <td>${declaration.child.firstName}</td>
-            <td>${declaration.firstParent.firstName} ${declaration.firstParent.lastName}</td>
-            <td>${declaration.secondParent.firstName} ${declaration.secondParent.lastName}</td>
+            <td>${date}</td>
+            <td >${lastName}</td>
+            <td>${firstName}</td>
+            <td>${fpFirstName} ${fpLastName}</td>
+            <td>${spFirstName} ${spLastName}</td>
+            <td>
+              <button type="button" class="btn btn-primary" onclick="showDetails('${id}')">Details</button>
+            </td>
         </tr>
     `;
     return line;

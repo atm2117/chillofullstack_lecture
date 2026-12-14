@@ -1,3 +1,5 @@
+users.html and users.js
+
 Map:
 
 Recupere les elements d'une liste un a un et les transformes.
@@ -20,9 +22,12 @@ join(""): joins les elements d'une liste sans separateur.
 join("-"): joins les elements d'une liste avec "-" comme separateur.
 
 Filter:
+  In JavaScript, the indexOf() method returns the first index at which a given element or substring is found in an array or string, or -1 if it is not present.
+
   Ajouter une input pour faire une recherche sur l'ecran.
   Une fois qu'un element est saisi dans la zone de recherche, le tableau/grille diminue.
   keypress et onkeyup pour faire notre recherche.
+  
   result of filter > -1, it exist.
 
 

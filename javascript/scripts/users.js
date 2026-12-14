@@ -1,4 +1,34 @@
 let users = [];
+let currentView = "table";
+
+const sortKeys = {
+  Nom: (user) => user.name,
+  Phone: (user) => user.phone,
+  Email: (user) => user.email,
+};
+
+const getVisibleUsers = () => {
+  const searchValue = document.getElementById("recherche").value.toLowerCase();
+  const searchValueCount = document.getElementById("recherche").value.length;
+  const sortValue = document.getElementById("sortFilter").value;
+  const getKey = sortKeys[sortValue] ?? sortKeys.Nom;
+
+  let filteredUsers =
+    searchValueCount >= 3
+      ? users.filter((user) => user.name.toLowerCase().includes(searchValue))
+      : users;
+
+  return filteredUsers.sort((a, b) => getKey(a).localeCompare(getKey(b)));
+};
+
+const render = () => {
+  if (currentView === "grid") {
+    handleGrid();
+  } else {
+    handleTable();
+  }
+};
+
 const handleResponse = (response) => {
   return response.json();
 };
@@ -23,7 +53,8 @@ const handleTable = () => {
         <tbody id="users-body">
   `;
   let tableEnd = `</tbody></table>`;
-  let userTable = users.map(
+  currentView = "table";
+  let userTable = getVisibleUsers().map(
     (user) =>
       `<tr>
             <td>${user.name}</td>
@@ -39,8 +70,9 @@ const handleTable = () => {
 let handleGrid = () => {
   let grid = `<div class="grid text-center grid-cols-2"> `;
   let gridEnd = `</div>`;
+  currentView = "grid";
 
-  let userGrid = users.map(
+  let userGrid = getVisibleUsers().map(
     (user) =>
       `<div class="card card-body">
             <h3>${user.name}</h3>
