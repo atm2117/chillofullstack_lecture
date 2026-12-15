@@ -1,0 +1,4 @@
+Les Fragments sont utiliser pour retourner une seule balises regroupant plusieurs elements.
+Eliminant les div inutiles.
+
+<></> ou <Fragment></Fragment>

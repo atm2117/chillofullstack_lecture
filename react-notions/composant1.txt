@@ -1,0 +1,32 @@
+Un composant est generalement representer par un fichier tsx contenant une fonction.
+Le nom d'un composant a generalement ce format <App />
+
+Un composant est un block de code reutilisable.
+export default Message; permet d'utiliser notre composant dans d'autre fichier.
+Un composant ne peut retourner qu'un seul tag.
+Apres avoir creer le composant, on peut l'utiliser dans un autre fichier.
+    Importer le composant.
+    L'utiliser dans le html en utilisant son nom <Message />
+
+Un composant peut etre reutiliser plusieurs fois.
+
+const Message = ()=> {
+    return (
+        <p>Premier message</p>
+    )
+}
+export default Message;
+
+
+import Message from "./Message";
+
+function App() {
+  return (
+    <div>
+      <h1>Formation React</h1>
+      <Message />
+      <Message />
+    </div>
+  );
+}
+export default App

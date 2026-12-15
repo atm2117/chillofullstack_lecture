@@ -1,0 +1,52 @@
+NPM:
+    Node package manager.
+    Permet d'utiliser les libraries sans se connecter sur internet.
+    Node nous permet de telecharger nos dependences en local.
+    http://nodejs.org/en
+    Verifier l'installation de nodejs
+        node -v
+
+Vite Js:
+    Utiliser pour generer notre projet react.
+    vitejs.dev
+    npm create vite@latest
+    Nom du projet: gestion-utilisateurs
+    npm install
+    npm start
+    npm run dev
+
+package.json
+    contient toutes les dependences du projet.
+    scripts: {}
+        npm run commands
+        eg: npm run dev
+    "dependencies": {}
+        required dependencies
+    "devDependencies": {}
+        Dependences utiliser en local.
+
+src/index.html:
+    point of entry of our project.
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+        /src/main.tsx fichier principale pour notre js/ts.
+        id="root": identifier utiliser pour generer notre code html.
+
+/src/main.tsx
+    createRoot(document.getElementById('root')!).render(
+        <StrictMode>
+            <App />
+        </StrictMode>,
+    )
+    Generes notre html en utilisant l'id='root'.
+    App.tsx contient notre js et html.
+    Nettoyer App.tsx
+
+Une page en react s'est un ensemble de composant qui nous permet de creer un website.
+
+code -> react -> Virtual DOM -> DOM
+
+Virtual DOM
+    verifie les composants qui ont etait modifier.
+    Et ne met a jour que ces composants.

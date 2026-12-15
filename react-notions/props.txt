@@ -1,0 +1,28 @@
+Props:
+    Ils sont utiliser pour passer des informations d'un composant parents a un composant enfants.
+
+Parent:
+
+function App() {
+  return (
+    <div>
+      <h1>Formation React</h1>
+      <Message firstName="Arnold" lastName="MT" />
+      <Message firstName="John" lastName="Doe" />
+    </div>
+  );
+}
+
+Child:
+
+type Props = {
+    firstName: string;
+    lastName: string;
+}
+
+const Message = (props: Props)=> {
+    return (
+        <p>Bonjour, {props.firstName} {props.lastName}!</p>
+    )
+}
+export default Message;

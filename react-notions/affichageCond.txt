@@ -1,0 +1,29 @@
+type Props = {
+    firstName: string;
+    lastName: string;
+    address?: string;
+    age?: number;
+    phone?: string;
+}
+
+address et age sont des proprietEs optionelle.
+On peut afficher nos donnEes sans les avoir.
+
+Verifier si les proprietEs existent avant de les affichiers:
+    {props.address && <span> de {props.address}</span>}
+    {props.age && <span> âgé de {props.age} ans</span>}
+
+    {props?.phone ? <span> a contacter au {props.phone}</span> : null}
+
+
+const Message = (props: Props)=> {
+    return (
+        <p>Bonjour, {props.firstName} {props.lastName}
+        {props.address && <span> de {props.address}</span>}
+        {props.age && <span> âgé de {props.age} ans</span>}
+        {props?.address ? <span> de {props.address}</span> : null}
+        {props?.phone ? <span> a contacter au {props.phone}</span> : null}
+        </p>
+    )
+}
+export default Message;

@@ -1,0 +1,7 @@
+Asynchronous allows the code to continue its flow without waiting for the response of the async method.
+
+async function handleResponse {
+    const response = await fetch("jsonplaceholder.com/users");
+    const data = await response.json();
+    handleData(data);
+}

@@ -1,0 +1,32 @@
+Have a list of constant in the App.tsx
+
+Avoir un component qui va recevoir cette liste de Messages comme props.
+Ce composant aura 2 type: Props et Message.
+Message aura 2 elements, id et message
+Props aura un element contenant l'array d'element.
+
+Dans notre composant Message, utiliser le map pour transformer la liste de message recu.
+
+
+import Message from "../Message"
+
+type Message = {
+    id: string;
+    texte: string;
+}
+
+type Props = {
+    messages?:Message[];
+}
+
+const Messages = (props: Props) => {
+
+    return (
+        <>
+            {props.messages?.map((message: Message) => 
+                <Message texte={message.texte} key={message.id} />
+            )}
+        </>
+    )
+}
+

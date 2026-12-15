@@ -1,0 +1,4 @@
+Tailwind est plus flexible que Bootstrap.
+Il ya la possibilitE de definir le contenue des classes.
+
+Google search: tailwind css react vite
