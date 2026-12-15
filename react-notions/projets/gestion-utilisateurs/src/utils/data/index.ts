@@ -45,7 +45,6 @@ const USERS = [
     "name": "Spence Lynn",
     "gender": "male",
     "company": "DECRATEX",
-    "email": "spencelynn@decratex.com",
     "phone": "+1 (940) 591-3385",
     "address": "847 Debevoise Avenue, Kipp, Idaho, 8925"
   },
@@ -81,7 +80,6 @@ const USERS = [
     "name": "Odonnell Ramsey",
     "gender": "male",
     "company": "MONDICIL",
-    "email": "odonnellramsey@mondicil.com",
     "phone": "+1 (844) 557-2354",
     "address": "374 Rewe Street, Zarephath, Guam, 8267"
   },

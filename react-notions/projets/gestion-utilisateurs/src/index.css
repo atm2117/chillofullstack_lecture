@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 .messages {
     border: 2px solid #cdcdcd;
     border-radius: 10px;
@@ -6,16 +8,3 @@
     padding: 10px;
 }
 
-.user {
-    border: 2px solid #cdcdcd;
-    border-radius: 10px;
-    background-color: #e3dddd;
-    padding: 10px; 
-}
-
-.users {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    column-gap: 8px;
-    row-gap: 8px;
-}
