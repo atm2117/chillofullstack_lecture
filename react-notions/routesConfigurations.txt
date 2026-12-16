@@ -1,0 +1,19 @@
+Creer 3 pages:
+    Page d'accueil, Liste des utilisateur, Un utilisateur.
+
+React Router navigation: React Router
+Install the dependency: npm install react-router
+
+Instruction:
+    https://reactrouter.com/start/declarative/installation
+
+In main.tsx
+import { BrowserRouter, Routes, Route } from "react-router";
+
+ReactDOM.createRoot(root).render(
+  <BrowserRouter>
+    <Routes>
+      <Route path="/" element={<App />} />
+    </Routes>
+  </BrowserRouter>,
+);

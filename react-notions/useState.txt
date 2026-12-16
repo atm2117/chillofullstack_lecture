@@ -1,0 +1,22 @@
+useState() is a react hook.
+useState allows us to control the value of fields in our components.
+
+Gerer les variables dans react a l'aide de useState.
+
+Les Hook permettent de manipuler les objects et reagir a des evenements.
+Les Hook sont des methodes mise a notre disposition par react.
+
+useState gere le state/etat d'un objet.
+On ne peut pas modifier directement un object en react.
+
+import { useState } from 'react';
+
+let defaultVal = "";
+const [name, setName] = useState(defaultVal);
+setName("Fred");
+
+const [sortedUsers, setSortedUsers] = useState(users);
+setSortedUsers([...result]);
+//users is an array.
+
+//Trier par ordre alphabetique de prenom
