@@ -4,3 +4,8 @@ Recuperer des photos d'utilisateur: https://jsonplaceholder.typicode.com/users
 
 Securiser nos API: https://zuplo.com/
 Mock API calls: https://json-server.dev/
+
+Design: https://excalidraw.com/
+User profile API: https://randomuser.me/photos
+Tailwind: https://tailwindcss.com/docs/align-items
+Bootstrap: https://getbootstrap.com/docs/6.0/getting-started/install/

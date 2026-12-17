@@ -5,15 +5,48 @@ React Router navigation: React Router
 Install the dependency: npm install react-router
 
 Instruction:
-    https://reactrouter.com/start/declarative/installation
+    https://reactrouter.com/start/data/installation
 
 In main.tsx
-import { BrowserRouter, Routes, Route } from "react-router";
+import { createBrowserRouter } from "react-router";
+import { RouterProvider } from "react-router/dom";
 
-ReactDOM.createRoot(root).render(
-  <BrowserRouter>
-    <Routes>
-      <Route path="/" element={<App />} />
-    </Routes>
-  </BrowserRouter>,
-);
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <div>Hello World</div>,
+  },
+]);
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <RouterProvider router={router} />,
+   </StrictMode>,
+)
+
+Move router to a new file and export it:
+    routes/routes.tsx
+
+Detail Additionnel:
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    children: [
+      { index: true, Component: App },  //page principal
+      { path: "users", element: <Users users={USERS}/> },
+    ]
+ }
+]);
+
+
+navigation Page
+ creer un fichier pages/dashboard/Dashboard.tsx qui va contenir notre Outlet.
+
+In App.tsx
+    Use <Link /> to direct to a given page.
+    <div>
+        <Link to={"/users"}>Les utilisateurs</Link>
+    </div>
+
+Les nouvelles vies: absolute element inside a relative element.

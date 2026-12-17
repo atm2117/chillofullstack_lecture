@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import User from './User';
+import { useEffect, useState } from 'react';
+import User from '../User';
 
 type User = {
     id:string,
@@ -18,6 +18,10 @@ type Props = {
 const Users = ({users}:Props) => {
     let [sortedUsers, setSortedUsers] = useState(users);
     let [alphabetically, setAlphabetically] = useState(1);
+
+    useEffect(()=>{
+      console.log("libre");
+    },[])
 
     const sortBy= (field:string,value:string) => {
         let result = sortedUsers.sort((firstUser:User, secondUser:User) => {

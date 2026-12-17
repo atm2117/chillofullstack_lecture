@@ -1,0 +1,14 @@
+UseEffect permet de gerer les differents effet/actions d'un composant.
+UseEffect est un hook mis a disposition par react.
+
+On peut utiliser UseEffect pour gerer nos requetes.
+
+useEffect ecrit comme ci dessous va logger "libre" lors de chaque actions.
+    useEffect(()=>{
+        console.log("libre");
+    })
+
+useEffect ecrit comme ci dessous va logger "libre" que lors du chargement de la page.
+    useEffect(()=>{
+        console.log("libre");
+    }, [])
