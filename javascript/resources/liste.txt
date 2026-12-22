@@ -6,6 +6,11 @@ Securiser nos API: https://zuplo.com/
 Mock API calls: https://json-server.dev/
 
 Design: https://excalidraw.com/
+Website Design: Figma
 User profile API: https://randomuser.me/photos
+Random pictures: http://pravatar.cc/
 Tailwind: https://tailwindcss.com/docs/align-items
 Bootstrap: https://getbootstrap.com/docs/6.0/getting-started/install/
+
+API: un endpoint qui nous permet d'acceder a certaines informations.
+JSON: format de transfer de donnEes entre 2 applications.

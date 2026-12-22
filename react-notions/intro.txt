@@ -1,13 +1,17 @@
 NPM:
     Node package manager.
+    Permet de gerer nos dependences.
+    npmjs.com est utiliser pour l'installation des packages.
     Permet d'utiliser les libraries sans se connecter sur internet.
     Node nous permet de telecharger nos dependences en local.
     http://nodejs.org/en
     Verifier l'installation de nodejs
         node -v
 
+    Developer -> Livrable -> Deployer
+
 Vite Js:
-    Utiliser pour generer notre projet react.
+    Utiliser pour generer notre projet react. (scaffolding)
     vitejs.dev
     npm create vite@latest
     Nom du projet: gestion-utilisateurs
@@ -40,6 +44,7 @@ src/index.html:
         </StrictMode>,
     )
     Generes notre html en utilisant l'id='root'.
+    render es similaire a innerHtml.
     App.tsx contient notre js et html.
     Nettoyer App.tsx
 

@@ -1,5 +1,6 @@
 useState() is a react hook.
 useState allows us to control the value of fields in our components.
+Permet de gerer nos variables.
 
 Gerer les variables dans react a l'aide de useState.
 

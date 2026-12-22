@@ -1,0 +1,42 @@
+const getUsers = ()=> {
+    fetch("https://jsonplaceholder.typicode.com/users")
+    .then((response)=> response.json())
+    .then(data=> setSortedUsers(users))
+}
+
+useEffect(() =>{
+    getUsers();
+},[])
+
+JSON.stringify(address): convertit un objet en string.
+
+Requetes async-await.
+
+    const getUsers = async()=> {
+        let response= await fetch("https://jsonplaceholder.typicode.com/users");
+        let users = await response.json();
+        setSortedUsers(users);
+    }
+
+    Appel asynchron, le reste de notre code n'attend pas et continue de s'executer.
+
+Requette en fonction d'un parameter:
+    Utiliser un <Link to="/users/${id}"> comme balise principale.
+    La carte deviendra comme un lien.
+    Configurer le liens dans routes/Routes.ts
+        path="users/:id"
+        :id est un placeholder pour la valeur que l'on doit passer.
+    Creer un nouveau composant, user-details/UserDetails.tsx
+        le composant va utiliser un useEffect() pour recuper les informations de l'utilisateurs en utilisant son userId.
+        Le composant va utiliser un useState() pour recuper l'userId.
+        Le composant va prendre un userId comme props params.
+        La params userId sera passer via le routes/Routes.tsx
+        let {userId} = useParams();
+
+    Displaying the raw object:
+        return (
+            <pre>{JSON.stringify(user, null, 2)}</pre>
+        );
+    Use map, div and p tags to display the content on the Ui. 
+
+    http://pravatar.cc/

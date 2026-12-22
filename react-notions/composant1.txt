@@ -1,5 +1,8 @@
+Un composant est une fonction qui retourne du html.
 Un composant est generalement representer par un fichier tsx contenant une fonction.
 Le nom d'un composant a generalement ce format <App />
+Single page application. Une page qui va afficher le contenue de plusieurs composants.
+JSX= JS+ XHTML. XHTML est un html strict. Chaque composant ouvert doit avoir un onglet pour les fermer.
 
 Un composant est un block de code reutilisable.
 export default Message; permet d'utiliser notre composant dans d'autre fichier.
@@ -30,3 +33,8 @@ function App() {
   );
 }
 export default App
+
+Les donnEes/parametres descendent, les actions remontent.
+
+Les donnEes doivent etre passEes sous forme de props.
+Les actions peuvent etre ecrites dans le parents et utiliser par le child.

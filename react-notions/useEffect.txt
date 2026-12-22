@@ -1,4 +1,4 @@
-UseEffect permet de gerer les differents effet/actions d'un composant.
+UseEffect permet de gerer les differents evenements/actions d'un composant.
 UseEffect est un hook mis a disposition par react.
 
 On peut utiliser UseEffect pour gerer nos requetes.

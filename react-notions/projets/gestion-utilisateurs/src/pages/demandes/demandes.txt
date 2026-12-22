@@ -1,3 +1,5 @@
 1. Creer un repertoire "demandes"
 2. Creer un composant "demandes" dans ce repertoire.
 3. Configurer la route pour naviguer entre les pages.
+
+Utiliser https://jsonplaceholder.typicode.com/posts pour Recuperer les postes.
