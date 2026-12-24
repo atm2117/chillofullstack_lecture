@@ -3,10 +3,11 @@ Recuperer du json en ligne: https://jsonplaceholder.typicode.com/users
 Recuperer des photos d'utilisateur: https://jsonplaceholder.typicode.com/users
 
 Securiser nos API: https://zuplo.com/
-Mock API calls: https://json-server.dev/
+Mock API calls, similateur de server: https://json-server.dev/
 
 Design: https://excalidraw.com/
 Website Design: Figma
+Gerer les taches: Trello
 User profile API: https://randomuser.me/photos
 Random pictures: http://pravatar.cc/
 Tailwind: https://tailwindcss.com/docs/align-items

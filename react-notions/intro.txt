@@ -16,6 +16,7 @@ Vite Js:
     npm create vite@latest
     Nom du projet: gestion-utilisateurs
     npm install
+        installation des dependences present dans package.json.
     npm start
     npm run dev
 

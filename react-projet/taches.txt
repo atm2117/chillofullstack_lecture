@@ -1,0 +1,17 @@
+Generation du projet
+    Configuration vite js.
+        npm create vite@latest
+        Nom du projet: website-naissance
+        npm install
+        npm start
+        npm run dev
+    Configure tailwind:
+        https://tailwindcss.com/docs/installation/using-vite
+        voir les Instructions dans react-notions/tailwind.txt
+    Configurer les navigation avec react-router
+        https://reactrouter.com/start/data/installation
+        Voir les Instructions react-notions/routesConfigurations.txt
+Afficher la listes des utilisateurs.
+Afficher la listes des demandes.
+Creer une demandes.
+Rajouter les demandes dans la liste.
